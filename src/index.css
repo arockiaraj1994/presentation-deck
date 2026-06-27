@@ -1,0 +1,110 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Google Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Google Sans Mono', ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-ring: var(--ring);
+  --radius-lg: var(--radius);
+  --shadow-card: var(--shadow-card);
+}
+
+/* Corporate "business template" theme — light surface, blue gradient brand */
+:root {
+  --background: hsl(210 33% 99%);
+  --foreground: hsl(215 28% 17%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(215 28% 17%);
+  --muted: hsl(214 40% 96%);
+  --muted-foreground: hsl(215 16% 47%);
+  --border: hsl(214 32% 91%);
+  --input: hsl(214 32% 91%);
+  --primary: hsl(214 84% 51%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(214 90% 96%);
+  --secondary-foreground: hsl(214 84% 38%);
+  --accent: hsl(214 90% 96%);
+  --accent-foreground: hsl(214 84% 38%);
+  --ring: hsl(214 84% 51%);
+  --radius: 1rem;
+  --deck-accent: hsl(214 84% 51%);
+  --deck-accent-soft: hsl(214 90% 96%);
+  /* Brand gradient palette (from the template) */
+  --brand-cyan: hsl(192 85% 48%);
+  --brand-blue: hsl(214 84% 48%);
+  --brand-navy: hsl(215 28% 16%);
+  --grad-blue: linear-gradient(135deg, hsl(192 85% 50%), hsl(214 84% 48%));
+  --grad-blue-strong: linear-gradient(135deg, hsl(202 90% 52%), hsl(220 88% 45%));
+  --grad-dark: linear-gradient(135deg, hsl(215 28% 22%), hsl(216 30% 11%));
+  --grad-ghost: linear-gradient(135deg, hsl(214 30% 95%), hsl(214 25% 90%));
+  --shadow-card: 0 4px 24px -4px hsl(214 40% 25% / 0.10), 0 8px 16px -8px hsl(214 40% 25% / 0.06);
+  --shadow-elevated: 0 18px 50px -10px hsl(214 50% 30% / 0.18);
+}
+
+.dark {
+  --background: hsl(222 47% 8%);
+  --foreground: hsl(210 40% 98%);
+  --card: hsl(222 47% 11%);
+  --card-foreground: hsl(210 40% 98%);
+  --muted: hsl(217 33% 15%);
+  --muted-foreground: hsl(215 20% 65%);
+  --border: hsl(217 33% 18%);
+  --input: hsl(217 33% 18%);
+  --primary: hsl(172 76% 41%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(172 40% 15%);
+  --secondary-foreground: hsl(172 60% 75%);
+  --accent: hsl(217 33% 15%);
+  --accent-foreground: hsl(210 40% 98%);
+  --ring: hsl(172 76% 41%);
+  --deck-accent-soft: hsl(172 40% 15%);
+  --shadow-card: 0 4px 24px -4px hsl(0 0% 0% / 0.3);
+  --shadow-elevated: 0 12px 40px -8px hsl(0 0% 0% / 0.4);
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Slide canvas — soft gradient backdrop */
+.slide-canvas {
+  background:
+    radial-gradient(ellipse 80% 60% at 92% 8%, hsl(214 84% 51% / 0.06), transparent),
+    radial-gradient(ellipse 60% 50% at 5% 95%, hsl(192 85% 50% / 0.05), transparent),
+    var(--background);
+}
+
+/* Hub hero gradient */
+.hub-hero-bg {
+  background:
+    radial-gradient(ellipse 70% 50% at 100% 0%, hsl(214 84% 51% / 0.10), transparent),
+    var(--background);
+}

@@ -1,0 +1,15 @@
+id: dev-playbook
+title: "Consistent AI Coding Across Multiple Tools"
+subtitle: "Build an MCP server & tools in Python"
+event: Chennaipy
+date: 2026-06-26
+duration_minutes: 20
+timer:
+  enabled: false
+slide_count: 18
+theme:
+  accent: "hsl(214 84% 51%)"
+  mode: light
+tags: [mcp, python, ai, developer-tools]
+assets:
+  screenshots: assets/screenshots/

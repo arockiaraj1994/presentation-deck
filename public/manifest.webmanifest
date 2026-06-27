@@ -1,0 +1,10 @@
+{
+  "name": "Conference Slide Server",
+  "short_name": "Slides",
+  "description": "Phone remote for conference presentations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafb",
+  "theme_color": "#14b8a6",
+  "icons": []
+}
